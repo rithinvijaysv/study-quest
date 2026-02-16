@@ -1,0 +1,7 @@
+{
+  "name": "Study Quest",
+  "description": "An AI-powered educational RPG where learning is an adventure. Features AI tutoring, visual mnemonic generation, and real-time voice sessions with the Oral Sage.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
